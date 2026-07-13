@@ -3,8 +3,10 @@ package com.example.usermanagement.service;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
 
 import com.example.usermanagement.dtos.LoginDTO;
+import com.example.usermanagement.dtos.QuoteDTO;
 import com.example.usermanagement.dtos.ResetPasswdDTO;
 import com.example.usermanagement.dtos.UserDTO;
 import com.example.usermanagement.entities.UserEntity;
@@ -160,6 +162,16 @@ public class UserService {
     		  throw new InvalidCredentialsException("invalid email or password");
     	  }
       }
+      
+      
+      public QuoteDTO randomQuote() {
+    	  
+    	  RestTemplate restTemplate = new RestTemplate();
+    	  String url = "https://dummyjson.com/quotes/random";
+    	  return restTemplate.getForObject(url, QuoteDTO.class);  
+    	  
+      }
+      
   
      
     

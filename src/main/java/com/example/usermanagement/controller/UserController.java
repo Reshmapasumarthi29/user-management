@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.usermanagement.dtos.ApiResponse;
 import com.example.usermanagement.dtos.LoginDTO;
+import com.example.usermanagement.dtos.QuoteDTO;
 import com.example.usermanagement.dtos.ResetPasswdDTO;
 import com.example.usermanagement.dtos.UserDTO;
 import com.example.usermanagement.service.UserService;
@@ -54,10 +55,22 @@ public class UserController {
 		UserDTO user = userservice.resetPasswd(resetDto);
 		
 		ApiResponse<UserDTO> response = new ApiResponse<>();
-		response.setStatus(201);
+		response.setStatus(200);
 		response.setMessage("Password updated");
 		response.setData(user);
 		
-		return new ResponseEntity<>(response, HttpStatus.CREATED);
+		return new ResponseEntity<>(response, HttpStatus.OK);
+	}
+	
+	@GetMapping("/dashboard")
+	public ResponseEntity<ApiResponse<QuoteDTO>> getRandomQuote(){
+		
+		QuoteDTO quote =  userservice.randomQuote();
+		ApiResponse< QuoteDTO> response = new ApiResponse<>();
+		response.setStatus(200);
+		response.setMessage("quote");
+		response.setData(quote);
+		
+		return new ResponseEntity<>(response, HttpStatus.OK);
 	}
 }
