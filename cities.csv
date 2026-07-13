@@ -1,0 +1,97 @@
+city_id,city_name,state_id
+1,Vijayawada,1
+2,Visakhapatnam,1
+3,Tirupati,1
+4,Guntur,1
+5,Kurnool,1
+
+6,Hyderabad,2
+7,Warangal,2
+8,Karimnagar,2
+9,Nizamabad,2
+
+10,Bengaluru,3
+11,Mysuru,3
+12,Mangalore,3
+13,Hubli,3
+
+14,Chennai,4
+15,Coimbatore,4
+16,Madurai,4
+17,Salem,4
+
+18,Kochi,5
+19,Thiruvananthapuram,5
+20,Kozhikode,5
+
+21,Mumbai,6
+22,Pune,6
+23,Nagpur,6
+24,Nashik,6
+
+25,Los Angeles,7
+26,San Diego,7
+27,San Francisco,7
+28,Sacramento,7
+
+29,Dallas,8
+30,Houston,8
+31,Austin,8
+32,San Antonio,8
+
+33,Miami,9
+34,Orlando,9
+35,Tampa,9
+
+36,New York City,10
+37,Buffalo,10
+38,Albany,10
+
+39,Toronto,11
+40,Ottawa,11
+41,Hamilton,11
+
+42,Vancouver,12
+43,Victoria,12
+44,Kelowna,12
+
+45,Montreal,13
+46,Quebec City,13
+47,Laval,13
+
+48,Calgary,14
+49,Edmonton,14
+50,Red Deer,14
+
+51,Sydney,15
+52,Newcastle,15
+53,Wollongong,15
+
+54,Melbourne,16
+55,Geelong,16
+56,Bendigo,16
+
+57,Brisbane,17
+58,Gold Coast,17
+59,Cairns,17
+
+60,Perth,18
+61,Fremantle,18
+62,Bunbury,18
+
+63,London,19
+64,Manchester,19
+65,Birmingham,19
+66,Liverpool,19
+
+67,Edinburgh,20
+68,Glasgow,20
+69,Dundee,20
+
+70,Cardiff,21
+71,Swansea,21
+72,Newport,21
+
+73,Belfast,22
+74,Lisburn,22
+75,Bangor,22
